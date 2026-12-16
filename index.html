@@ -208,7 +208,7 @@
     <div class="row-left">
       <div class="row-meta">Jan 2025, Present · USC Dynamics and Control Lab</div>
       <div class="row-title">Robust Control Framework for Retractable Tether Multirotor UAVs</div>
-      <div class="row-desc">Retractable tether UAV systems introduce a fundamentally unsolved controls problem, where the vehicle must remain stable as the tether transitions between slack and taut states mid-flight. I developed a geometric controller with adaptive gains and a novel Low Frequency Learning filter, validated against realistic wind and sensor disturbances. This work earned the NASA SC Space Grant Consortium and 2nd Place at the IMECE 2025 ASME Undergraduate Expo.</div>
+      <div class="row-desc">Developed an adaptive geometric controller with tension feedforward and Low Frequency Learning for retractable-tether UAVs. Simulations achieved 1.7 mm RMS tracking error and approximately 15× lower applied-force-rate demand than same-gain unfiltered MRAC; envelope-aware planning admitted 36% narrower ports than uniform worst-case margins. Instrumented-reel hardware procurement and assembly are underway. Magellan Scholar Award, 2027.</div>
       <div class="row-tags"><span class="tag">MATLAB and Simulink</span><span class="tag">Python</span><span class="tag">Control Systems Design</span><span class="tag">UAV Dynamics and Navigation</span><span class="tag">Adaptive Control</span><span class="tag">Sensor and Data Acquisition</span></div>
     </div>
     <span class="row-arrow">↗</span>
@@ -274,11 +274,13 @@
 
   <div class="awards-section">
     <div class="section-lbl" style="margin-bottom:12px;">AWARDS AND RECOGNITION</div>
+    <div class="award-row"><span class="award-yr">2027</span><div><div class="award-name">Magellan Scholar Award</div><div class="award-org">University of South Carolina · RTMUAV Research</div></div></div>
     <div class="award-row"><span class="award-yr">2026</span><div><div class="award-name">NASA SC Space Grant Consortium</div><div class="award-org">RTMUAV Control Research · Dynamics and Control Lab, USC</div></div></div>
     <div class="award-row"><span class="award-yr">2025</span><div><div class="award-name">2nd Place, ASME Undergraduate Expo, IMECE 2025</div><div class="award-org">RTMUAV Control Research · Dynamics and Control Lab, USC</div></div></div>
     <div class="award-row"><span class="award-yr">2025</span><div><div class="award-name">Magellan Mini Undergraduate Research Grant</div><div class="award-org">University of South Carolina</div></div></div>
     <div class="award-row"><span class="award-yr">2025</span><div><div class="award-name">Undergraduate Conference Grant</div><div class="award-org">University of South Carolina · November 2025</div></div></div>
     <div class="award-row"><span class="award-yr">2025</span><div><div class="award-name">Honors Conference Grant</div><div class="award-org">University of South Carolina Honors College · November 2025</div></div></div>
+    <div class="award-row"><span class="award-yr">2024–26</span><div><div class="award-name">President’s List / Dean’s List</div><div class="award-org">University of South Carolina · Fall 2024 through Spring 2026</div></div></div>
     <div class="award-row"><span class="award-yr">2022</span><div><div class="award-name">Metric System Award</div><div class="award-org">South Carolina Junior Academy of Science</div></div></div>
   </div>
 
@@ -296,7 +298,7 @@
     <div class="row-left">
       <div class="row-meta">Jan 2025, Present · USC Dynamics and Control Lab</div>
       <div class="row-title">Robust Control Framework for Retractable Tether Multirotor UAVs</div>
-      <div class="row-desc">Retractable tether UAV systems introduce a fundamentally unsolved controls problem, where the vehicle must remain stable as the tether transitions between slack and taut states mid-flight. I developed a geometric controller with adaptive gains and a novel Low Frequency Learning filter, validated against realistic wind and sensor disturbances.</div>
+      <div class="row-desc">Developed an adaptive geometric controller with tension feedforward and Low Frequency Learning for retractable-tether UAVs. Simulations achieved 1.7 mm RMS tracking error and approximately 15× lower applied-force-rate demand than same-gain unfiltered MRAC; envelope-aware planning admitted 36% narrower ports than uniform worst-case margins. Instrumented-reel hardware procurement and assembly are underway. Magellan Scholar Award, 2027.</div>
       <div class="row-tags"><span class="tag">MATLAB and Simulink</span><span class="tag">Python</span><span class="tag">Control Systems Design</span><span class="tag">UAV Dynamics and Navigation</span><span class="tag">Adaptive Control</span><span class="tag">Sensor and Data Acquisition</span></div>
     </div>
     <span class="row-arrow">↗</span>
@@ -361,7 +363,7 @@
     <button class="back-btn" onclick="showPage('projects')">← Back to Projects</button>
     <div class="proj-meta">Jan 2025, Present · Dynamics and Control Lab, University of South Carolina</div>
     <div class="proj-title">Robust Control Framework for Retractable Tether Multirotor UAVs</div>
-    <div class="proj-desc">Developing a robust control framework for RTMUAVs, tackling the unsolved problem of maintaining stability through slack-to-taut tether transitions under real-world disturbances. This work has sharpened expertise in nonlinear dynamics, adaptive control, and high-fidelity simulation.</div>
+    <div class="proj-desc">Adaptive geometric control, simulation-validated maneuver envelopes, and instrumented-reel hardware development for retractable-tether multirotor UAVs. Components are being received and assembly is underway, with hardware validation and flight testing planned.</div>
   </div>
   <div class="proj-body">
     <h2>Overview</h2>
@@ -370,7 +372,7 @@
     <h2>UAV Dynamics and System Modeling</h2>
     <ul>
       <li>Developed a full coupled dynamic model of the UAV, tether, and payload as a unified system, capturing the nonlinear interactions between all three bodies across both tether states</li>
-      <li>Tested and successfully controlled the UAV against disturbances triggering slack state mid-flight</li>
+      <li>Tested the controller in simulated flight under disturbances that triggered slack-tether conditions</li>
     </ul>
 
     <h2>Tether Modeling</h2>
@@ -391,7 +393,12 @@
     </div>
 
     <h2>Controller Design and Low Frequency Learning</h2>
-    <p>The geometric controller uses adaptive gains to handle both tether states. The Low Frequency Learning (LFL) filter was developed as a key addition, filtering through high frequency noise by comparing it to a weight estimate, eliminating leakage bias. Compared to standard MRAC, LFL tracked much more precisely, required less control rate effort from the UAV, and achieved this at the same learning rate, proving to be an effective addition to the controller for more effective response.</p>
+    <p>The controller combines measured near-end tension feedforward with Low Frequency Learning (LFL) adaptive compensation. Feedforward removes the dominant tether-force coupling, while adaptation compensates for residual uncertainty. The LFL modification compares the adaptive weights with their low-frequency estimate, enabling fast adaptation with smoother control-rate behavior.</p>
+    <ul>
+      <li>Achieved 1.7 mm RMS tracking error versus 3.5 mm for unfiltered model reference adaptive control (MRAC) at the same learning rate in the deploy–hold–retrieve simulation</li>
+      <li>Reduced RMS applied-force-rate demand by approximately 15× relative to same-gain unfiltered MRAC under matched disturbances; this measures control-rate demand, not energy consumption</li>
+      <li>Evaluated response under wind gusts, noisy and biased tension sensing, measurement noise, actuator lag, and slack-to-taut re-engagement</li>
+    </ul>
     <figure class="project-figure figure-results">
       <img src="images/RTMUAV/LFLResults.png" alt="Tracking-error comparison of feedforward, MRAC, and Low Frequency Learning, with near-end tether tension during re-engagement" onclick="openLightbox(this)" loading="lazy" decoding="async">
       <figcaption class="media-caption">LFL tracking comparison during deployment and retrieval, with tether tension and tracking response during re-engagement</figcaption>
@@ -407,11 +414,18 @@
       </div>
     </div>
 
+    <h2>Modeling and Stability Analysis</h2>
+    <ul>
+      <li>Represented the tether as unilateral elastic links with natural length, stiffness, and damping scheduled by deployed length</li>
+      <li>Analyzed uniformly ultimately bounded tracking over finite missions consisting of monotone reel operations and holds, subject to the model’s bounded-rate, bounded-acceleration, sensing, and control assumptions</li>
+      <li>Examined how reeling changes internal cable energy and motivates constraints on allowable reel profiles</li>
+    </ul>
+
     <h2>Disturbance Modeling</h2>
     <ul>
-      <li>Realistic disturbances incorporated into the modeling and tests</li>
-      <li>8-tone gust field</li>
-      <li>Sensor noise included in the tension feedback term</li>
+      <li>Applied an 8-tone gust field with randomized phases</li>
+      <li>Included tension-sensor noise and bias, state-measurement noise, and actuator lag in the controller study</li>
+      <li>Checked maneuver envelopes on independent, held-out disturbance trials</li>
     </ul>
 
     <h2>Goals</h2>
@@ -426,14 +440,14 @@
     <div class="section-layout">
       <div>
     <ul>
-      <li>Maneuver envelopes to replace fixed safety margins with maneuver-specific, validated clearance requirements</li>
-      <li>Ran randomized simulations and extracted 95th-percentile excursion envelopes</li>
-      <li>Tested with tether lengths from 2 to 6 meters</li>
-      <li>Tested and compared results from 2D and 3D simulations</li>
-      <li>Hover and Reel: longer tether and larger disturbance generally increase required clearance; full 3D validation shows the planar model needs a fidelity correction</li>
-      <li>Transit: envelope increases strongly with both speed and tether length; planning can trade transit speed against required clearance</li>
-      <li>Swing Arrest: peak excursion is similar in planar and 3D, mostly due to the initial swing; gain sweeps showed tuning helps but does not eliminate the discrepancy</li>
-      <li>Observed large operating-excursion cones in some runs with a 2 m tether</li>
+      <li>Developed maneuver-specific envelopes for payload excursion, vehicle tracking error, and settling behavior in place of uniform clearance margins</li>
+      <li>Ran Python Monte Carlo campaigns, extracted 95th-percentile excursion envelopes, and checked predictions on held-out disturbance trials</li>
+      <li>Compared reduced-order planar and 3D models to assess fidelity effects on clearance predictions</li>
+      <li>Hover and Reel: longer tethers and larger disturbances generally require more clearance; matched-metric 3D comparisons identify where planar envelopes need a fidelity correction</li>
+      <li>Transit: required clearance increases with speed and tether length, enabling planning trades between transit speed and available space</li>
+      <li>Swing Arrest: evaluated active damping and the trade between retrieving a swinging payload and arresting the swing before reeling</li>
+      <li>Envelope-aware planning admitted deployment ports 36% narrower than a uniform worst-case margin in simulation</li>
+      <li>The planning result is simulation-based; experimental calibration is planned as the instrumented-reel hardware is completed</li>
     </ul>
       </div>
       <div class="section-media">
@@ -446,16 +460,16 @@
 
     <h2>Reeling Platform</h2>
     <ul>
-      <li>Novel reeling system weighing under 500 to 800 g, tracking tether tension and direction in real time</li>
-      <li>Previously only done with ground-linked systems with heavy infrastructure, so scaling down was a significant challenge</li>
-      <li>Two-axis gimbal with rotary sensors measures tether direction</li>
-      <li>Reel-rotation sensor tracks tether deployment and retrieval</li>
-      <li>Provides the near-end tension value needed for onboard controller calculations</li>
-      <li>Key requirements: lightweight module and sensor package, required payload capability, commanded reel speed within available power budget, and onboard tension and direction measurements for flight testing</li>
+      <li>Receiving components and assembling the instrumented reeling module; hardware validation and flight testing are planned</li>
+      <li>Designing to a target mass below 800 g, with payload capacity, commanded reel speed, and available power as system constraints</li>
+      <li>A two-axis gimbal and rotary angle sensing provide tether-direction measurements</li>
+      <li>An axial load cell provides near-end tension feedback, while a drum encoder tracks tether deployment and retrieval</li>
+      <li>The sensor package is intended to supply the near-end tension vector required by the controller and future envelope monitoring</li>
     </ul>
 
     <h2>Awards and Presentations</h2>
     <ul>
+      <li>Magellan Scholar Award, 2027</li>
       <li>NASA SC Space Grant Consortium Undergraduate Research Award, 2026</li>
       <li>2nd Place, IMECE 2025 ASME Undergraduate Expo</li>
       <li>Magellan Mini Undergraduate Research Grant, 2025</li>
@@ -786,12 +800,12 @@
   <div class="skill-group">
     <div class="skill-group-inner">
     <div class="skill-group-lbl">SOFTWARE</div>
-    <div class="skill-item"><div><div class="skill-name">MATLAB and Simulink</div><div class="skill-desc">Primary simulation environment for RTMUAV controller development, adaptive gain tuning, and LFL filter validation against wind and sensor disturbances.</div></div><span class="skill-level">Proficient</span></div>
+    <div class="skill-item"><div><div class="skill-name">MATLAB and Simulink</div><div class="skill-desc">RTMUAV controller development, nonlinear dynamics modeling, adaptive gain tuning, and LFL performance evaluation under gusts, sensor noise, and actuator lag.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">CATIA 3DExperience</div><div class="skill-desc">Surface modeling for aerodynamic bodywork optimization for Formula SAE, and full F1 car CAD development using Generative Shape Design.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">CREO Parametric</div><div class="skill-desc">Full vehicle CAD assemblies integrating aerodynamic components with chassis and suspension geometry for Formula SAE. 100+ hours of experience.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">ANSYS Fluent</div><div class="skill-desc">20+ CFD simulations across iterative bodywork configurations for the USC Formula SAE aerodynamic package, plus steady-state and transient inlet–isolator simulations for an ongoing experimental comparison study. Led team study sessions on turbulence model selection.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">OpenFOAM</div><div class="skill-desc">5 full simulations across yaw angles 0 to 8 degrees on a 2026-regulation F1 car model, using rotating MRFs and kOmegaSST turbulence modeling.</div></div><span class="skill-level">Intermediate</span></div>
-    <div class="skill-item"><div><div class="skill-name">Python</div><div class="skill-desc">Simulation environment development for RTMUAV flight envelope mapping and safety region analysis.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Python</div><div class="skill-desc">Monte Carlo simulation campaigns, held-out validation, maneuver-envelope identification, and clearance analysis for RTMUAV planning.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">C++</div><div class="skill-desc">General programming for embedded and control systems applications.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Abaqus FEA</div><div class="skill-desc">I-beam bending analysis using C3D8R solid elements, elastoplastic material behavior, frictionless roller contact, and local mesh refinement; comparison of predicted and measured midspan deflection.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">SolidWorks</div><div class="skill-desc">3D CAD modeling for mechanical design and component development.</div></div><span class="skill-level">Intermediate</span></div>
@@ -807,13 +821,13 @@
     <div class="skill-item"><div><div class="skill-name">Control Systems Design</div><div class="skill-desc">Geometric controller design with state-switching logic and adaptive gains for the RTMUAV system, validated against real-world disturbances.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">UAV Dynamics and Navigation</div><div class="skill-desc">Full coupled dynamic modeling of UAV, tether, and payload interactions across slack and taut tether states, including nonlinear effects.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">Aerodynamic Design</div><div class="skill-desc">Full external aero package design including front wing, rear wing, nose, and sidepods for FSAE competition, and F1 car modeling for crosswind CFD study.</div></div><span class="skill-level">Intermediate</span></div>
-    <div class="skill-item"><div><div class="skill-name">Adaptive Control and State Estimation</div><div class="skill-desc">MRAC and Low Frequency Learning filter implementation, demonstrating improved tracking precision and reduced control effort over standard methods.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Adaptive Control and State Estimation</div><div class="skill-desc">MRAC and Low Frequency Learning (LFL) implementation, achieving 1.7 mm RMS tracking error and approximately 15× lower applied-force-rate demand than same-gain unfiltered MRAC in simulation.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Turbulence Modeling</div><div class="skill-desc">kOmegaSST and other turbulence model selection and application across ANSYS Fluent and OpenFOAM simulations, including shock-boundary layer interaction in a scramjet isolator.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Nonlinear Dynamics Modeling</div><div class="skill-desc">Coupled dynamic modeling of multi-body systems with nonlinear interactions, including spring-damper and multilink tether representations.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Vehicle Dynamics and Performance Analysis</div><div class="skill-desc">Downforce, drag, and aerodynamic balance analysis across iterative design configurations for motorsport applications.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Compressible Flow Analysis</div><div class="skill-desc">Mach 4.9 inlet–isolator modeling, reflected shock and expansion-wave analysis, and transient response to prescribed back-pressure forcing; experimental comparison and model assessment in progress.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Finite Element Analysis</div><div class="skill-desc">Iterative I-beam design using stress and displacement analysis, reaction-force checks, and comparison with a physical three-point bending test.</div></div><span class="skill-level">Intermediate</span></div>
-    <div class="skill-item"><div><div class="skill-name">Sensor and Data Acquisition</div><div class="skill-desc">Rotary sensor integration and tension measurement systems for the RTMUAV reeling platform.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Sensor and Data Acquisition</div><div class="skill-desc">Instrumented-reel design using load-cell tension sensing, gimbal angle sensing, and drum-position encoders; hardware procurement and assembly are in progress.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Wind Tunnel Testing</div><div class="skill-desc">Experimental aerodynamic testing and result analysis for design validation.</div></div><span class="skill-level">Intermediate</span></div>
     </div>
   </div>
@@ -852,9 +866,11 @@
     <p>I am an aerospace engineering student interested in dynamics, control systems, aerodynamics, and structural design. My experience spans UAV controls research, Formula SAE aerodynamic development, and independent computational studies of high-speed and motorsport flows. I enjoy connecting mathematical models and simulations with practical design, manufacturing, and testing. This portfolio highlights my technical contributions, design decisions, and results across these projects.</p>
     <h2>Education</h2>
     <p><strong style="color:var(--text);">University of South Carolina</strong> · Aug 2024, Present<br>
-    B.S. Aerospace Engineering · GPA 4.0 · Class of 2028<br>
+    B.S.E., Aerospace Engineering · GPA 4.00/4.00 · Class of 2028<br>
     Minors: Electrical Engineering, Mechanical Engineering, Nuclear Engineering<br>
-    Relevant Coursework: Advanced Thermodynamics, Finite Element Analysis, Structures, Compressible Flows, Controls</p>
+    Relevant Coursework: Propulsion Technologies, Flight and Orbital Mechanics, Aerospace Structures I, Finite Element Stress Analysis, Compressible Aerodynamics, Applied Thermodynamics<br>
+    Planned Spring 2027: Flight Dynamics and Control, Circuits, Signals and Systems<br>
+    Academic Recognition: President’s List / Dean’s List, Fall 2024 through Spring 2026</p>
   </div>
   <footer>shashwat06yadav@gmail.com &nbsp;·&nbsp; yadavs@email.sc.edu &nbsp;·&nbsp; (803) 665-9096 &nbsp;·&nbsp; <a href="https://linkedin.com/in/shashwatyadav06" target="_blank">LinkedIn</a> &nbsp;·&nbsp; US Citizen</footer>
 </div>
