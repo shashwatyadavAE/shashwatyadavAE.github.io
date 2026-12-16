@@ -494,11 +494,11 @@
 
     <div class="media-stack">
       <div>
-        <img src="images/FEA_Project/Final_Mises.png" alt="Abaqus von Mises stress contour and finite element mesh of the I-beam web around its four holes" onclick="openLightbox(this)" style="cursor:pointer">
+        <img src="images/FEA_Project/Final_Mises.png" alt="Abaqus von Mises stress contour and finite element mesh of the I-beam web around its four holes" onclick="openLightbox(this)" style="cursor:pointer;background-color:#fff">
         <div class="media-caption">Von Mises stress distribution and local mesh refinement in the final beam design</div>
       </div>
       <div>
-        <img src="images/FEA_Project/Final_U.png" alt="Abaqus displacement contour of the final aluminum I-beam design" onclick="openLightbox(this)" style="cursor:pointer">
+        <img src="images/FEA_Project/Final_U.png" alt="Abaqus displacement contour of the final aluminum I-beam design" onclick="openLightbox(this)" style="cursor:pointer;background-color:#fff">
         <div class="media-caption">Simulated displacement of the final I-beam design</div>
       </div>
     </div>
@@ -856,7 +856,7 @@
     const img = document.getElementById('lightbox-img');
     const vid = document.getElementById('lightbox-vid');
     if (el.tagName === 'VIDEO') { vid.src = el.src; vid.style.display='block'; img.style.display='none'; }
-    else { img.src = el.src; img.style.display='block'; vid.style.display='none'; }
+    else { img.src = el.src; img.style.backgroundColor = el.style.backgroundColor || 'transparent'; img.style.display='block'; vid.style.display='none'; }
     document.getElementById('lightbox').classList.add('open');
   }
   function closeLightbox() {
