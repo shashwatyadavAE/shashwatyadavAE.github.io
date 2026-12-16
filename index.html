@@ -169,7 +169,7 @@
     <div class="hero-grid"></div>
     <div class="hero-eyebrow">AEROSPACE ENGINEERING · UNIVERSITY OF SOUTH CAROLINA · CLASS OF 2028</div>
     <div class="hero-name">Shashwat<br><em>Yadav</em></div>
-    <div class="hero-desc">Aerospace engineering student with experience in control systems, aerodynamics, and CFD. Targeting space, military aircraft, motorsports, and propulsion.</div>
+    <div class="hero-desc">Aerospace engineering student with experience in control systems, aerodynamics, CFD, and finite element analysis. Targeting space, military aircraft, motorsports, and propulsion.</div>
     <div class="hero-btns">
       <button class="btn" onclick="showPage('projects')">View Projects</button>
       <a class="btn btn-ghost" href="Yadav_Shashwat_Portfolio.pdf" download>Download Portfolio (PDF)</a>
@@ -199,11 +199,21 @@
     <span class="row-arrow">↗</span>
   </div>
 
+  <div class="project-row" onclick="showProject('fea')">
+    <div class="row-left">
+      <div class="row-meta">Oct 2026, Nov 2026 · University of South Carolina</div>
+      <div class="row-title">I-Beam Design and Fabrication for Finite Element Stress Analysis</div>
+      <div class="row-desc">Designed a lightweight 6061 aluminum I-beam for a three-point bending challenge, handling CAD, design iterations, Abaqus simulation, and machining drawings. The 0.905 lb beam met all requirements and remained elastic through 10,000 lbf, 60% above the required load. Compared measured deflection with simulation and applied basic GD&amp;T principles to communicate manufacturing requirements.</div>
+      <div class="row-tags"><span class="tag">Abaqus FEA</span><span class="tag">CAD</span><span class="tag">Finite Element Analysis</span><span class="tag">GD&amp;T</span><span class="tag">Machining Drawings</span><span class="tag">Experimental Validation</span></div>
+    </div>
+    <span class="row-arrow">↗</span>
+  </div>
+
   <div class="project-row" onclick="showProject('scramjet')">
     <div class="row-left">
       <div class="row-meta">Oct 2026, Present · Personal Project</div>
-      <div class="row-title">Scramjet Supersonic Isolator Unstart and Shock Train Transient Simulation</div>
-      <div class="row-desc">Back-pressure spikes can push a scramjet isolator's shock train upstream and cause inlet unstart. In ANSYS Fluent, I set up a Mach 4.9 steady-state isolator flow following a UT Austin experiment, then ran transient compressible CFD with a back-pressure ramp to 200 kPa followed by a hold, capturing how the shock system migrates upstream and settles. Quantitative comparison with the experiment is in progress.</div>
+      <div class="row-title">CFD Modeling and Experimental Comparison of a Mach 4.9 Scramjet Inlet–Isolator</div>
+      <div class="row-desc">Developed an ANSYS Fluent model of a Mach 4.9 inlet–isolator based on a published UT Austin experiment. The study examines shock reflections, boundary-layer interactions, and response to a prescribed back-pressure ramp. Ongoing work focuses on comparison with experimental measurements and assessment of the numerical setup and modeling assumptions.</div>
       <div class="row-tags"><span class="tag">ANSYS Fluent</span><span class="tag">CFD</span><span class="tag">Compressible Flow Analysis</span><span class="tag">Turbulence Modeling</span><span class="tag">Shock-Boundary Layer Interaction</span></div>
     </div>
     <span class="row-arrow">↗</span>
@@ -232,7 +242,7 @@
   <div class="skills-section">
     <div class="section-lbl" style="margin-bottom:14px;">SKILLS</div>
     <div class="skills-wrap">
-      <span class="skill-pill">ANSYS Fluent</span><span class="skill-pill">OpenFOAM</span><span class="skill-pill">CATIA 3DExperience</span><span class="skill-pill">CREO Parametric</span><span class="skill-pill">MATLAB and Simulink</span><span class="skill-pill">Python</span><span class="skill-pill">C++</span><span class="skill-pill">Abaqus FEA</span><span class="skill-pill">SolidWorks</span><span class="skill-pill">JavaScript / HTML / CSS</span><span class="skill-pill">CFD</span><span class="skill-pill">Aerodynamic Design</span><span class="skill-pill">Control Systems Design</span><span class="skill-pill">UAV Dynamics and Navigation</span><span class="skill-pill">Adaptive Control</span><span class="skill-pill">Turbulence Modeling</span><span class="skill-pill">Downforce and Drag Analysis</span><span class="skill-pill">Carbon Fiber Fabrication</span><span class="skill-pill">Wind Tunnel Testing</span><span class="skill-pill">Vehicle Dynamics</span><span class="skill-pill">Nonlinear Dynamics Modeling</span><span class="skill-pill">Robotics and Autonomous Systems</span><span class="skill-pill">Sensor and Data Acquisition</span><span class="skill-pill">Compressible Flow Analysis</span><span class="skill-pill">Shock-Boundary Layer Interaction</span><span class="skill-pill">FEA</span><span class="skill-pill">3D Printing</span><span class="skill-pill">Circuit Design and Soldering</span><span class="skill-pill">Experimental Design</span><span class="skill-pill">Data Analysis</span><span class="skill-pill">Technical Writing</span><span class="skill-pill">Team Leadership</span>
+      <span class="skill-pill">ANSYS Fluent</span><span class="skill-pill">OpenFOAM</span><span class="skill-pill">CATIA 3DExperience</span><span class="skill-pill">CREO Parametric</span><span class="skill-pill">MATLAB and Simulink</span><span class="skill-pill">Python</span><span class="skill-pill">C++</span><span class="skill-pill">Abaqus FEA</span><span class="skill-pill">SolidWorks</span><span class="skill-pill">JavaScript / HTML / CSS</span><span class="skill-pill">CFD</span><span class="skill-pill">Aerodynamic Design</span><span class="skill-pill">Control Systems Design</span><span class="skill-pill">UAV Dynamics and Navigation</span><span class="skill-pill">Adaptive Control</span><span class="skill-pill">Turbulence Modeling</span><span class="skill-pill">Downforce and Drag Analysis</span><span class="skill-pill">Carbon Fiber Fabrication</span><span class="skill-pill">Wind Tunnel Testing</span><span class="skill-pill">Vehicle Dynamics</span><span class="skill-pill">Nonlinear Dynamics Modeling</span><span class="skill-pill">Robotics and Autonomous Systems</span><span class="skill-pill">Sensor and Data Acquisition</span><span class="skill-pill">Compressible Flow Analysis</span><span class="skill-pill">Shock-Boundary Layer Interaction</span><span class="skill-pill">FEA</span><span class="skill-pill">GD&amp;T</span><span class="skill-pill">Machining Drawings</span><span class="skill-pill">Design for Manufacturing</span><span class="skill-pill">Contact Modeling</span><span class="skill-pill">Experimental Validation</span><span class="skill-pill">3D Printing</span><span class="skill-pill">Circuit Design and Soldering</span><span class="skill-pill">Experimental Design</span><span class="skill-pill">Data Analysis</span><span class="skill-pill">Technical Writing</span><span class="skill-pill">Team Leadership</span>
     </div>
     <div class="skills-link" onclick="showPage('skills')">View full Skills page →</div>
   </div>
@@ -277,11 +287,21 @@
     <span class="row-arrow">↗</span>
   </div>
 
+  <div class="project-row" onclick="showProject('fea')">
+    <div class="row-left">
+      <div class="row-meta">Oct 2026, Nov 2026 · University of South Carolina</div>
+      <div class="row-title">I-Beam Design and Fabrication for Finite Element Stress Analysis</div>
+      <div class="row-desc">Designed a lightweight 6061 aluminum I-beam for a three-point bending challenge, handling CAD, design iterations, Abaqus simulation, and machining drawings. The 0.905 lb beam met all requirements and remained elastic through 10,000 lbf, 60% above the required load. Compared measured deflection with simulation and applied basic GD&amp;T principles to communicate manufacturing requirements.</div>
+      <div class="row-tags"><span class="tag">Abaqus FEA</span><span class="tag">CAD</span><span class="tag">Finite Element Analysis</span><span class="tag">GD&amp;T</span><span class="tag">Machining Drawings</span><span class="tag">Experimental Validation</span></div>
+    </div>
+    <span class="row-arrow">↗</span>
+  </div>
+
   <div class="project-row" onclick="showProject('scramjet')">
     <div class="row-left">
       <div class="row-meta">Oct 2026, Present · Personal Project</div>
-      <div class="row-title">Scramjet Supersonic Isolator Unstart and Shock Train Transient Simulation</div>
-      <div class="row-desc">Back-pressure spikes can push a scramjet isolator's shock train upstream and cause inlet unstart. In ANSYS Fluent, I set up a Mach 4.9 steady-state isolator flow following a UT Austin experiment, then ran transient compressible CFD with a back-pressure ramp to 200 kPa followed by a hold, capturing how the shock system migrates upstream and settles. Quantitative comparison with the experiment is in progress.</div>
+      <div class="row-title">CFD Modeling and Experimental Comparison of a Mach 4.9 Scramjet Inlet–Isolator</div>
+      <div class="row-desc">Developed an ANSYS Fluent model of a Mach 4.9 inlet–isolator based on a published UT Austin experiment. The study examines shock reflections, boundary-layer interactions, and response to a prescribed back-pressure ramp. Ongoing work focuses on comparison with experimental measurements and assessment of the numerical setup and modeling assumptions.</div>
       <div class="row-tags"><span class="tag">ANSYS Fluent</span><span class="tag">CFD</span><span class="tag">Compressible Flow Analysis</span><span class="tag">Turbulence Modeling</span><span class="tag">Shock-Boundary Layer Interaction</span></div>
     </div>
     <span class="row-arrow">↗</span>
@@ -441,72 +461,138 @@
   <footer>shashwat06yadav@gmail.com &nbsp;·&nbsp; yadavs@email.sc.edu &nbsp;·&nbsp; (803) 665-9096 &nbsp;·&nbsp; <a href="https://linkedin.com/in/shashwatyadav06" target="_blank">LinkedIn</a> &nbsp;·&nbsp; US Citizen</footer>
 </div>
 
+<!-- ═══════════════════════ I-BEAM FEA ═══════════════════════ -->
+<div id="page-project-fea" class="page">
+  <div class="proj-hero">
+    <button class="back-btn" onclick="showPage('projects')">← Back to Projects</button>
+    <div class="proj-meta">Oct 2026, Nov 2026 · EMCH 308, University of South Carolina</div>
+    <div class="proj-title">I-Beam Design and Fabrication for Finite Element Stress Analysis</div>
+    <div class="proj-desc">Designed a lightweight aluminum I-beam for a class bending-test challenge, using iterative CAD and Abaqus analysis to meet weight, strength, and manufacturing requirements. Personally handled CAD modeling, design iterations, finite element simulation, and machining drawings.</div>
+  </div>
+  <div class="proj-body">
+    <h2>Design Constraints and Manufacturing</h2>
+    <ul>
+      <li>Required four holes through the web, a final weight below 1 lb, and elastic behavior under at least 6,250 lbf, corresponding to a 1.25 factor on the 5,000 lbf design load</li>
+      <li>Developed a 6061 aluminum beam with rounded flange cutouts to reduce weight while limiting sharp transitions and stress concentrations</li>
+      <li>Personally handled CAD modeling, design iterations, Abaqus simulation, and machining drawings within the project team</li>
+      <li>Created dimensioned machining drawings, learning and applying basic geometric dimensioning and tolerancing (GD&amp;T) principles to communicate manufacturing requirements</li>
+      <li>Coordinated with machinists to clarify dimensions and confirm the design could be manufactured</li>
+      <li>Achieved a final weight of 0.905 lb and manufacturing cost of $207.37, below the 1 lb limit and $600 budget</li>
+    </ul>
+
+    <p><a href="images/FEA_Project/final_revision.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View Machining Drawings (PDF)</a></p>
+
+    <h2>Abaqus Finite Element Analysis</h2>
+    <ul>
+      <li>Modeled three-point bending with roller supports spaced 8 in apart and a central load increasing to 6,250 lbf, using frictionless contact</li>
+      <li>Defined 6061 aluminum with Young's modulus of 10,000 ksi, Poisson's ratio of 0.33, and an elastoplastic material model with an initial yield stress of 40 ksi</li>
+      <li>Used C3D8R eight-node, reduced-integration solid elements to capture three-dimensional deformation at a manageable computational cost</li>
+      <li>Applied a general mesh spacing of 0.20 in, with local refinement to 0.02 in along selected edges near tighter geometric features</li>
+      <li>Compared von Mises stress distributions and stress concentrations across design iterations to guide material removal and geometry changes</li>
+      <li>Checked that support reactions balanced the applied load and extracted bottom-surface deflection at midspan for comparison with experimental measurements</li>
+    </ul>
+
+    <div class="media-stack">
+      <div>
+        <img src="images/FEA_Project/Final_Mises.png" alt="Abaqus von Mises stress contour and finite element mesh of the I-beam web around its four holes" onclick="openLightbox(this)" style="cursor:pointer">
+        <div class="media-caption">Von Mises stress distribution and local mesh refinement in the final beam design</div>
+      </div>
+      <div>
+        <img src="images/FEA_Project/Final_U.png" alt="Abaqus displacement contour of the final aluminum I-beam design" onclick="openLightbox(this)" style="cursor:pointer">
+        <div class="media-caption">Simulated displacement of the final I-beam design</div>
+      </div>
+    </div>
+
+    <h2>Experimental Validation and Results</h2>
+    <ul>
+      <li>Compared Abaqus predictions with measured bottom-surface deflection at midspan during a three-point bending test</li>
+      <li>Predicted and measured load–deflection curves showed similar trends, with approximately 11% difference in deflection near the end of the elastic range</li>
+      <li>Differences may reflect idealized support and contact conditions and variation in the physical test setup</li>
+      <li>Remained elastic through 10,000 lbf, exceeding the required elastic load capacity by 60%</li>
+      <li>Testing stopped at the hydraulic press's 11,000 lbf limit, with minimal plastic deformation observed</li>
+      <li>Met all project requirements, including web-hole geometry, weight, elastic load capacity, and manufacturing budget</li>
+    </ul>
+
+    <div class="media-stack">
+      <div>
+        <img src="images/FEA_Project/DefelectionvsLoad.png" alt="Measured and Abaqus-predicted midspan deflection plotted against applied load" onclick="openLightbox(this)" style="cursor:pointer">
+        <div class="media-caption">Bottom-surface deflection at midspan: Abaqus simulation versus experiment</div>
+      </div>
+      <div>
+        <img src="images/FEA_Project/TestingPic.jpg" alt="Physical three-point bending test of the manufactured aluminum I-beam" onclick="openLightbox(this)" style="cursor:pointer">
+        <div class="media-caption">Physical bending test of the manufactured I-beam</div>
+      </div>
+    </div>
+  </div>
+  <footer>shashwat06yadav@gmail.com &nbsp;·&nbsp; yadavs@email.sc.edu &nbsp;·&nbsp; (803) 665-9096 &nbsp;·&nbsp; <a href="https://linkedin.com/in/shashwatyadav06" target="_blank">LinkedIn</a> &nbsp;·&nbsp; US Citizen</footer>
+</div>
+
 <!-- ═══════════════════════ SCRAMJET ═══════════════════════ -->
 <div id="page-project-scramjet" class="page">
   <div class="proj-hero">
     <button class="back-btn" onclick="showPage('projects')">← Back to Projects</button>
     <div class="proj-meta">Oct 2026, Present · Personal Project</div>
-    <div class="proj-title">Scramjet Supersonic Isolator Unstart and Shock Train Transient Simulation</div>
-    <div class="proj-desc">Transient compressible CFD of a supersonic isolator under controlled back-pressure forcing, starting from a Mach 4.9 steady-state baseline set up to follow a UT Austin isolator experiment.</div>
+    <div class="proj-title">CFD Modeling and Experimental Comparison of a Mach 4.9 Scramjet Inlet–Isolator</div>
+    <div class="proj-desc">Compressible RANS modeling of a supersonic inlet–isolator, investigating agreement with published UT Austin measurements and the influence of numerical resolution, boundary conditions, and modeling assumptions.</div>
   </div>
   <div class="proj-body">
     <h2>Overview</h2>
-    <p>Supersonic inlets and isolators are critical components in scramjet propulsion systems, tasked with diffusing high-speed airflow and establishing a stable pressure gradient prior to the combustor. However, back-pressure spikes can cause the internal shock train to migrate upstream, leading to complete inlet “unstart” and catastrophic thrust collapse. Steady-state behavior is well documented, but capturing the transient relaxation response and shock-train anchoring under specific forcing functions remains a difficult computational problem. The goal of this study is to model and analyze the transient unstart mechanics of a supersonic isolator under controlled forcing conditions to evaluate dynamic stability boundaries.</p>
+    <p>Supersonic inlet–isolators compress incoming air while helping isolate the inlet from pressure disturbances generated downstream. Excessive back pressure can drive the internal shock system upstream, disrupt airflow, and cause inlet unstart. This project uses ANSYS Fluent to investigate these flow features in a geometry based on a published UT Austin experiment. The goal is to assess how well a compressible RANS model reproduces the experimental flow and identify where numerical resolution, boundary conditions, and modeling assumptions limit its predictions.</p>
 
-    <h2>Compressible Flow and Solver Setup (ANSYS Fluent)</h2>
+    <h2>Compressible Flow and Numerical Setup</h2>
     <ul>
-      <li>Full compressible Navier-Stokes formulation coupled with the energy equation to resolve severe thermal gradients and shock-boundary layer interactions (SBLI)</li>
-      <li>Ideal gas density law with temperature-dependent molecular viscosity to account for temperature and pressure changes through supersonic flow</li>
-      <li>k-omega SST turbulence model to capture boundary layer separation, large recirculation zones, and the steep adverse pressure gradients of internal shock trains</li>
-      <li>Fine time increments in the transient solver to resolve high-frequency pressure waves without numerical diffusion damping</li>
+      <li>Configured a compressible Navier–Stokes model in ANSYS Fluent, including the energy equation to account for temperature changes through shocks and expansions</li>
+      <li>Modeled air using ideal-gas density and temperature-dependent molecular viscosity</li>
+      <li>Applied the k–ω SST turbulence model to model turbulent boundary layers, adverse pressure gradients, and shock-induced separation</li>
+      <li>Established a Mach 4.9 inflow with a freestream static pressure of approximately 5 kPa, following the published inlet–isolator configuration</li>
+      <li>Developed a steady baseline to initialize transient cases and distinguish the original wave pattern from changes caused by downstream pressure forcing</li>
     </ul>
 
-    <h2>Steady-State Baseline (Mach 4.9)</h2>
+    <h2>Steady-State Baseline</h2>
     <ul>
-      <li>Set up the Mach 4.9 inflow and isolator geometry following the UT Austin inlet-isolator experiment, with a freestream static pressure of about 5 kPa</li>
-      <li>The converged solution shows an oblique shock from the inlet ramp reflecting between the walls and forming a shock train down the duct, with the expected pressure rise across each shock</li>
-      <li>Used this converged solution as the initial condition for the transient cases, so every transient starts from the same steady baseline</li>
-      <!-- TODO: add quantitative comparison to the UT Austin wall pressure data (percent error, shock positions) once the comparison is done -->
-      <li>Quantitative comparison of wall pressure and shock locations against the experimental data is in progress</li>
+      <li>Obtained an internal pattern of oblique shock reflections and expansion waves as the incoming flow passes through the inlet and isolator</li>
+      <li>Examined static-pressure contours to identify compression regions, wave-reflection locations, and interactions with the wall boundary layers</li>
+      <li>Used the baseline to establish the initial flow structure before applying increased downstream pressure</li>
+      <li>Preparing a comparison of normalized wall-pressure distributions and wave locations with published experimental measurements</li>
     </ul>
+
     <div class="media-stack">
       <div>
-        <img src="images/Scramjet Shock Isolation/Steady_State.png" alt="Steady-state static pressure contour of the isolator at Mach 4.9" onclick="openLightbox(this)" style="cursor:pointer">
+        <img src="images/Scramjet Shock Isolation/Steady_State.png" alt="Steady-state static pressure contour of the inlet–isolator at Mach 4.9" onclick="openLightbox(this)" style="cursor:pointer">
         <div class="media-caption">Steady-state static pressure (Pa), Mach 4.9 inflow</div>
       </div>
     </div>
 
-    <h2>Linear Ramp Transient Simulation</h2>
+    <h2>Transient Back-Pressure Investigation</h2>
     <ul>
-      <!-- TODO: add ramp rate and total time, e.g. "at X Pa/s over Y ms" -->
-      <li>Starting from the steady baseline, raised the outlet back pressure linearly to a 200 kPa cap, then held it constant until the flow reached a new steady state</li>
-      <li>The ramp simulates progressive downstream throttling and drives the shock train upstream, and the hold shows where the shock system settles once the forcing stops</li>
-      <li>The results show the shock structure moving upstream and a growing separated region constricting the flow, which affects mass flow rate and shock development into the combustor</li>
+      <li>Starting from the steady baseline, prescribed a linear outlet-pressure ramp toward 200 kPa at 2 × 10⁸ Pa/s, followed by a constant-pressure hold</li>
+      <li>Used a 1 μs time step to investigate the evolving response to downstream pressure forcing; time-step sensitivity remains part of the numerical assessment</li>
+      <li>Examined changes in shock structure and the growth of low-velocity regions that reduce the effective flow passage</li>
+      <li>Investigating whether the predicted response develops into a sustained internal shock system or progresses toward inlet unstart</li>
+      <li>Treating the prescribed pressure ramp as an idealized downstream disturbance, with its differences from the experimental throttling mechanism considered during comparison</li>
     </ul>
+
     <div class="media-stack">
       <div>
         <video src="images/Scramjet Shock Isolation/mach-animation_linear.mp4" controls muted loop playsinline></video>
-        <div class="media-caption">Mach number, back-pressure ramp to 200 kPa and hold</div>
+        <div class="media-caption">Mach number response to the prescribed outlet-pressure ramp and hold</div>
       </div>
       <div>
         <video src="images/Scramjet Shock Isolation/pressure-animation_linear.mp4" controls muted loop playsinline></video>
-        <div class="media-caption">Pressure, back-pressure ramp to 200 kPa and hold</div>
+        <div class="media-caption">Pressure response to the prescribed outlet-pressure ramp and hold</div>
       </div>
     </div>
 
-    <h2>Hysteresis Study (In Progress)</h2>
+    <h2>Experimental Comparison and Modeling Limitations (In Progress)</h2>
     <ul>
-      <li>Ramping the back pressure up to the cap and then back down to the baseline to see whether the shock train returns to its original position</li>
-      <li>Comparing the shock-train location on the way up and on the way down at the same back pressure to quantify hysteresis and relaxation time scales</li>
-      <li>Aims to map operating limits for restart and recovery after an unstart, not just the onset</li>
+      <li>Compare predicted and measured normalized wall pressure, focusing on pressure-rise magnitude and the axial locations of major wave interactions</li>
+      <li>Evaluate whether differences originate primarily in the steady baseline or emerge during transient forcing</li>
+      <li>Assess sensitivity to mesh resolution, near-wall spacing, time step, and convergence within each transient step</li>
+      <li>Examine the influence of the incoming boundary-layer profile and upstream domain extent on separation and shock motion</li>
+      <li>Distinguish agreement in the overall flow pattern from quantitative agreement in pressure, shock position, and transient response</li>
+      <li>Use the comparison to identify which flow features the current model reproduces reliably and which require changes in numerical resolution or physical modeling</li>
     </ul>
 
-    <h2>Accelerating Inflow Study (In Progress)</h2>
-    <ul>
-      <li>Adding a time-varying inflow Mach number to the back-pressure forcing, to represent a vehicle accelerating while the combustor pressure rises</li>
-      <li>Examines how the rate of acceleration changes the shock-train position and the back pressure at which unstart occurs</li>
-      <li>Assumptions about how the freestream conditions change with Mach number will be stated alongside the results</li>
-    </ul>
   </div>
   <footer>shashwat06yadav@gmail.com &nbsp;·&nbsp; yadavs@email.sc.edu &nbsp;·&nbsp; (803) 665-9096 &nbsp;·&nbsp; <a href="https://linkedin.com/in/shashwatyadav06" target="_blank">LinkedIn</a> &nbsp;·&nbsp; US Citizen</footer>
 </div>
@@ -547,6 +633,22 @@
       <li>This effect causes a slight drift of the L/D ratio downward</li>
       <li>Conclusion: crosswinds up to 8 degrees have no effect on overall L/D ratios of the car, with effects only on yawing moments, forces, and aerodynamic center</li>
     </ul>
+
+    <h2>Aerodynamic Coefficients Across Yaw Angles</h2>
+    <div class="media-stack">
+      <div>
+        <img src="images/F1 CFD Study/CDvsYaw.png" alt="Drag coefficient plotted against yaw angle" onclick="openLightbox(this)" style="cursor:pointer">
+        <div class="media-caption">Drag coefficient versus yaw angle</div>
+      </div>
+      <div>
+        <img src="images/F1 CFD Study/CLvsYaw.png" alt="Lift coefficient plotted against yaw angle" onclick="openLightbox(this)" style="cursor:pointer">
+        <div class="media-caption">Lift coefficient versus yaw angle</div>
+      </div>
+      <div>
+        <img src="images/F1 CFD Study/LDvsYaw.png" alt="Lift-to-drag ratio plotted against yaw angle" onclick="openLightbox(this)" style="cursor:pointer">
+        <div class="media-caption">Lift-to-drag ratio versus yaw angle</div>
+      </div>
+    </div>
 
     <h2>0 Degree Results (Baseline)</h2>
     <div class="media-5col">
@@ -637,11 +739,11 @@
     <div class="skill-item"><div><div class="skill-name">MATLAB and Simulink</div><div class="skill-desc">Primary simulation environment for RTMUAV controller development, adaptive gain tuning, and LFL filter validation against wind and sensor disturbances.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">CATIA 3DExperience</div><div class="skill-desc">Surface modeling for aerodynamic bodywork optimization for Formula SAE, and full F1 car CAD development using Generative Shape Design.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">CREO Parametric</div><div class="skill-desc">Full vehicle CAD assemblies integrating aerodynamic components with chassis and suspension geometry for Formula SAE. 100+ hours of experience.</div></div><span class="skill-level">Proficient</span></div>
-    <div class="skill-item"><div><div class="skill-name">ANSYS Fluent</div><div class="skill-desc">20+ CFD simulations across iterative bodywork configurations for the USC Formula SAE aerodynamic package, plus steady-state and transient compressible simulations of a scramjet isolator shock train. Led team study sessions on turbulence model selection.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">ANSYS Fluent</div><div class="skill-desc">20+ CFD simulations across iterative bodywork configurations for the USC Formula SAE aerodynamic package, plus steady-state and transient inlet–isolator simulations for an ongoing experimental comparison study. Led team study sessions on turbulence model selection.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">OpenFOAM</div><div class="skill-desc">5 full simulations across yaw angles 0 to 8 degrees on a 2026-regulation F1 car model, using rotating MRFs and kOmegaSST turbulence modeling.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Python</div><div class="skill-desc">Simulation environment development for RTMUAV flight envelope mapping and safety region analysis.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">C++</div><div class="skill-desc">General programming for embedded and control systems applications.</div></div><span class="skill-level">Intermediate</span></div>
-    <div class="skill-item"><div><div class="skill-name">Abaqus FEA</div><div class="skill-desc">Finite element analysis for structural simulation coursework and design validation.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Abaqus FEA</div><div class="skill-desc">I-beam bending analysis using C3D8R solid elements, elastoplastic material behavior, frictionless roller contact, and local mesh refinement; comparison of predicted and measured midspan deflection.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">SolidWorks</div><div class="skill-desc">3D CAD modeling for mechanical design and component development.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">JavaScript / HTML / CSS</div><div class="skill-desc">Web development, including this portfolio site.</div></div><span class="skill-level">Intermediate</span></div>
     </div>
@@ -650,6 +752,8 @@
   <div class="skill-group">
     <div class="skill-group-inner">
     <div class="skill-group-lbl">ENGINEERING DISCIPLINES</div>
+    <div class="skill-item"><div><div class="skill-name">Contact and Material Modeling</div><div class="skill-desc">Applied frictionless roller contact and an elastoplastic aluminum material model in Abaqus to simulate three-point bending.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Experimental Validation</div><div class="skill-desc">Compared Abaqus-predicted and measured load–deflection behavior for a manufactured I-beam and evaluated differences between the model and physical test.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Control Systems Design</div><div class="skill-desc">Geometric controller design with state-switching logic and adaptive gains for the RTMUAV system, validated against real-world disturbances.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">UAV Dynamics and Navigation</div><div class="skill-desc">Full coupled dynamic modeling of UAV, tether, and payload interactions across slack and taut tether states, including nonlinear effects.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">Aerodynamic Design</div><div class="skill-desc">Full external aero package design including front wing, rear wing, nose, and sidepods for FSAE competition, and F1 car modeling for crosswind CFD study.</div></div><span class="skill-level">Intermediate</span></div>
@@ -657,8 +761,8 @@
     <div class="skill-item"><div><div class="skill-name">Turbulence Modeling</div><div class="skill-desc">kOmegaSST and other turbulence model selection and application across ANSYS Fluent and OpenFOAM simulations, including shock-boundary layer interaction in a scramjet isolator.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Nonlinear Dynamics Modeling</div><div class="skill-desc">Coupled dynamic modeling of multi-body systems with nonlinear interactions, including spring-damper and multilink tether representations.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Vehicle Dynamics and Performance Analysis</div><div class="skill-desc">Downforce, drag, and aerodynamic balance analysis across iterative design configurations for motorsport applications.</div></div><span class="skill-level">Intermediate</span></div>
-    <div class="skill-item"><div><div class="skill-name">Compressible Flow Analysis</div><div class="skill-desc">Coursework in compressible flows, applied to a scramjet isolator study covering steady-state validation, shock train behavior, and transient unstart under back-pressure forcing.</div></div><span class="skill-level">Intermediate</span></div>
-    <div class="skill-item"><div><div class="skill-name">Finite Element Analysis</div><div class="skill-desc">Structural simulation and design validation using Abaqus, with coursework in FEA methods and applications.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Compressible Flow Analysis</div><div class="skill-desc">Mach 4.9 inlet–isolator modeling, reflected shock and expansion-wave analysis, and transient response to prescribed back-pressure forcing; experimental comparison and model assessment in progress.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Finite Element Analysis</div><div class="skill-desc">Iterative I-beam design using stress and displacement analysis, reaction-force checks, and comparison with a physical three-point bending test.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Sensor and Data Acquisition</div><div class="skill-desc">Rotary sensor integration and tension measurement systems for the RTMUAV reeling platform.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Wind Tunnel Testing</div><div class="skill-desc">Experimental aerodynamic testing and result analysis for design validation.</div></div><span class="skill-level">Intermediate</span></div>
     </div>
@@ -667,6 +771,8 @@
   <div class="skill-group">
     <div class="skill-group-inner">
     <div class="skill-group-lbl">MANUFACTURING AND FABRICATION</div>
+    <div class="skill-item"><div><div class="skill-name">GD&amp;T and Machining Drawings</div><div class="skill-desc">Created dimensioned I-beam machining drawings and applied basic geometric dimensioning and tolerancing principles; clarified manufacturing requirements with machinists.</div></div><span class="skill-level">Beginner</span></div>
+    <div class="skill-item"><div><div class="skill-name">Design for Manufacturing</div><div class="skill-desc">Iterated rounded cutouts and practical machining dimensions to meet I-beam weight, load, and cost requirements; coordinated design review with machinists.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Carbon Fiber Fabrication</div><div class="skill-desc">Wet layup, autoclave processing, and fiberglass fabrication for aerodynamic bodywork components.</div></div><span class="skill-level">Beginner</span></div>
     <div class="skill-item"><div><div class="skill-name">3D Printing and Rapid Prototyping</div><div class="skill-desc">FDM printing for test apparatus fabrication, including a 3D-printed honeycomb DPF model for research hardware.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Circuit Design and Soldering</div><div class="skill-desc">End-to-end hardware fabrication for research test apparatus, including circuit design and soldering.</div></div><span class="skill-level">Intermediate</span></div>
