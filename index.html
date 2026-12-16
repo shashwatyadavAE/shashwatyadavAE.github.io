@@ -100,11 +100,36 @@
   .media-grid img, .media-grid video { width: 100%; display: block; border: 1px solid var(--line); cursor: pointer; }
   .media-grid-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; width: 100%; }
   .media-grid-2col video, .media-grid-2col img { width: 100%; display: block; border: 1px solid var(--line); }
-  .media-stack { display: flex; flex-direction: column; gap: 28px; margin: 20px -6% 16px; }
-  .media-stack video, .media-stack img { width: 100%; display: block; border: 1px solid var(--line); }
+  .media-stack { display: flex; flex-direction: column; gap: 24px; margin: 20px auto 16px; width: 100%; max-width: 680px; }
+  .media-stack video, .media-stack img { width: 100%; height: auto; max-height: 400px; object-fit: contain; display: block; border: 1px solid var(--line); }
   .media-caption { font-size: 12px; color: var(--text-dark); margin-top: 6px; text-align: center; }
   .media-5col { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin-top: 16px; width: 100%; }
   .media-5col img { width: 100%; display: block; border: 1px solid var(--line); cursor: pointer; }
+
+
+  /* Project figures stay compact on the page; click an image for the full view. */
+  .proj-body img { max-width: 100%; }
+  .media-grid-2col { max-width: 800px; margin-left: auto; margin-right: auto; }
+  .media-grid-2col video, .media-grid-2col img { height: auto; max-height: 320px; object-fit: contain; }
+  .section-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: start; margin: 16px 0 24px; }
+  .section-layout > div { min-width: 0; }
+  .section-layout ul:last-child, .section-layout p:last-child { margin-bottom: 0; }
+  .section-media { display: flex; flex-direction: column; gap: 20px; align-items: center; min-width: 0; }
+  .project-figure { width: 100%; max-width: var(--figure-width, 520px); margin: 0 auto; min-width: 0; }
+  .project-figure img { display: block; width: 100%; height: auto; max-height: 380px; object-fit: contain; border: 1px solid var(--line); cursor: zoom-in; }
+  .project-figure .media-caption { line-height: 1.6; }
+  .figure-model { --figure-width: 300px; }
+  .figure-results { --figure-width: 520px; margin-top: 20px; margin-bottom: 24px; }
+  .figure-envelope { --figure-width: 440px; }
+  .section-layout--fea .project-figure { --figure-width: 420px; }
+  .section-layout--fea .project-figure img { max-height: 240px; }
+  .section-layout--fea .figure-test img { max-height: 300px; }
+  #page-project-f1cfd .media-stack { max-width: 520px; }
+  #page-project-f1cfd .media-stack img { max-height: 340px; }
+
+  @media (min-width: 1180px) {
+    .section-layout { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  }
 
   /* SKILLS PAGE */
   .page-header { padding: 48px var(--pad) 32px; border-bottom: 1px solid var(--line); }
@@ -203,7 +228,7 @@
     <div class="row-left">
       <div class="row-meta">Oct 2026, Nov 2026 · University of South Carolina</div>
       <div class="row-title">I-Beam Design and Fabrication for Finite Element Stress Analysis</div>
-      <div class="row-desc">Designed a lightweight 6061 aluminum I-beam for a three-point bending challenge, handling CAD, design iterations, Abaqus simulation, and machining drawings. The 0.905 lb beam met all requirements and remained elastic through 10,000 lbf, 60% above the required load. Compared measured deflection with simulation and applied basic GD&amp;T principles to communicate manufacturing requirements.</div>
+      <div class="row-desc">Designed a lightweight 6061 aluminum I-beam for a three-point bending challenge, handling CAD, design iterations, Abaqus simulation, and machining drawings. The 0.905 lb beam met all project requirements; testing stopped at 11,000 lbf with minimal plastic deformation. Compared simulated and measured deflection, used DIC to observe surface strain, and applied basic GD&amp;T principles in machining drawings.</div>
       <div class="row-tags"><span class="tag">Abaqus FEA</span><span class="tag">CAD</span><span class="tag">Finite Element Analysis</span><span class="tag">GD&amp;T</span><span class="tag">Machining Drawings</span><span class="tag">Experimental Validation</span></div>
     </div>
     <span class="row-arrow">↗</span>
@@ -242,7 +267,7 @@
   <div class="skills-section">
     <div class="section-lbl" style="margin-bottom:14px;">SKILLS</div>
     <div class="skills-wrap">
-      <span class="skill-pill">ANSYS Fluent</span><span class="skill-pill">OpenFOAM</span><span class="skill-pill">CATIA 3DExperience</span><span class="skill-pill">CREO Parametric</span><span class="skill-pill">MATLAB and Simulink</span><span class="skill-pill">Python</span><span class="skill-pill">C++</span><span class="skill-pill">Abaqus FEA</span><span class="skill-pill">SolidWorks</span><span class="skill-pill">JavaScript / HTML / CSS</span><span class="skill-pill">CFD</span><span class="skill-pill">Aerodynamic Design</span><span class="skill-pill">Control Systems Design</span><span class="skill-pill">UAV Dynamics and Navigation</span><span class="skill-pill">Adaptive Control</span><span class="skill-pill">Turbulence Modeling</span><span class="skill-pill">Downforce and Drag Analysis</span><span class="skill-pill">Carbon Fiber Fabrication</span><span class="skill-pill">Wind Tunnel Testing</span><span class="skill-pill">Vehicle Dynamics</span><span class="skill-pill">Nonlinear Dynamics Modeling</span><span class="skill-pill">Robotics and Autonomous Systems</span><span class="skill-pill">Sensor and Data Acquisition</span><span class="skill-pill">Compressible Flow Analysis</span><span class="skill-pill">Shock-Boundary Layer Interaction</span><span class="skill-pill">FEA</span><span class="skill-pill">GD&amp;T</span><span class="skill-pill">Machining Drawings</span><span class="skill-pill">Design for Manufacturing</span><span class="skill-pill">Contact Modeling</span><span class="skill-pill">Experimental Validation</span><span class="skill-pill">3D Printing</span><span class="skill-pill">Circuit Design and Soldering</span><span class="skill-pill">Experimental Design</span><span class="skill-pill">Data Analysis</span><span class="skill-pill">Technical Writing</span><span class="skill-pill">Team Leadership</span>
+      <span class="skill-pill">ANSYS Fluent</span><span class="skill-pill">OpenFOAM</span><span class="skill-pill">CATIA 3DExperience</span><span class="skill-pill">CREO Parametric</span><span class="skill-pill">MATLAB and Simulink</span><span class="skill-pill">Python</span><span class="skill-pill">C++</span><span class="skill-pill">Abaqus FEA</span><span class="skill-pill">SolidWorks</span><span class="skill-pill">JavaScript / HTML / CSS</span><span class="skill-pill">CFD</span><span class="skill-pill">Aerodynamic Design</span><span class="skill-pill">Control Systems Design</span><span class="skill-pill">UAV Dynamics and Navigation</span><span class="skill-pill">Adaptive Control</span><span class="skill-pill">Turbulence Modeling</span><span class="skill-pill">Downforce and Drag Analysis</span><span class="skill-pill">Carbon Fiber Fabrication</span><span class="skill-pill">Wind Tunnel Testing</span><span class="skill-pill">Vehicle Dynamics</span><span class="skill-pill">Nonlinear Dynamics Modeling</span><span class="skill-pill">Robotics and Autonomous Systems</span><span class="skill-pill">Sensor and Data Acquisition</span><span class="skill-pill">Compressible Flow Analysis</span><span class="skill-pill">Shock-Boundary Layer Interaction</span><span class="skill-pill">FEA</span><span class="skill-pill">GD&amp;T</span><span class="skill-pill">Machining Drawings</span><span class="skill-pill">Design for Manufacturing</span><span class="skill-pill">Contact Modeling</span><span class="skill-pill">Experimental Validation</span><span class="skill-pill">Digital Image Correlation (DIC)</span><span class="skill-pill">3D Printing</span><span class="skill-pill">Circuit Design and Soldering</span><span class="skill-pill">Experimental Design</span><span class="skill-pill">Data Analysis</span><span class="skill-pill">Technical Writing</span><span class="skill-pill">Team Leadership</span>
     </div>
     <div class="skills-link" onclick="showPage('skills')">View full Skills page →</div>
   </div>
@@ -291,7 +316,7 @@
     <div class="row-left">
       <div class="row-meta">Oct 2026, Nov 2026 · University of South Carolina</div>
       <div class="row-title">I-Beam Design and Fabrication for Finite Element Stress Analysis</div>
-      <div class="row-desc">Designed a lightweight 6061 aluminum I-beam for a three-point bending challenge, handling CAD, design iterations, Abaqus simulation, and machining drawings. The 0.905 lb beam met all requirements and remained elastic through 10,000 lbf, 60% above the required load. Compared measured deflection with simulation and applied basic GD&amp;T principles to communicate manufacturing requirements.</div>
+      <div class="row-desc">Designed a lightweight 6061 aluminum I-beam for a three-point bending challenge, handling CAD, design iterations, Abaqus simulation, and machining drawings. The 0.905 lb beam met all project requirements; testing stopped at 11,000 lbf with minimal plastic deformation. Compared simulated and measured deflection, used DIC to observe surface strain, and applied basic GD&amp;T principles in machining drawings.</div>
       <div class="row-tags"><span class="tag">Abaqus FEA</span><span class="tag">CAD</span><span class="tag">Finite Element Analysis</span><span class="tag">GD&amp;T</span><span class="tag">Machining Drawings</span><span class="tag">Experimental Validation</span></div>
     </div>
     <span class="row-arrow">↗</span>
@@ -340,7 +365,7 @@
   </div>
   <div class="proj-body">
     <h2>Overview</h2>
-    <p>Tethered UAV (TMUAV) systems offer compelling advantages in persistent aerial operations, especially retractable tethers (RTMUAV). However they introduce a fundamentally difficult controls problem: the system must remain stable as the tether dynamically transitions between a slack (unconstrained) and taut (tension-loaded) state. Currently, a controller framework capable of handling both of these states and employing RTMUAV use in high risk situations does not exist. The goal of this project is to build a controller that is robust against these conditions, allowing for expanded use of RTMUAVs.</p>
+    <p>Tethered UAV (TMUAV) systems offer compelling advantages in persistent aerial operations, especially retractable tethers (RTMUAV). However they introduce a fundamentally difficult controls problem: the system must remain stable as the tether dynamically transitions between a slack (unconstrained) and taut (tension-loaded) state. Currently, a controller framework capable of handling both of these states and employing RTMUAV use in high risk situations does not exist. The goal of this project is to build a controller that is robust under these conditions, allowing for expanded use of RTMUAVs.</p>
 
     <h2>UAV Dynamics and System Modeling</h2>
     <ul>
@@ -349,14 +374,28 @@
     </ul>
 
     <h2>Tether Modeling</h2>
+    <div class="section-layout">
+      <div>
     <ul>
       <li>Modeled the tether under both slack and taut conditions, incorporating state-switching logic with adaptive gains to handle the transition dynamics that destabilize conventional controllers</li>
       <li>Used spring-damper model to accurately predict and model tether tension and dynamics</li>
       <li>Multilink model in order to more accurately model tether behavior</li>
     </ul>
+      </div>
+      <div class="section-media">
+    <figure class="project-figure figure-model">
+      <img src="images/RTMUAV/TetherModeling.png" alt="Diagram of the multirotor, reeling mechanism, multilink tether, and suspended payload" onclick="openLightbox(this)" loading="lazy" decoding="async">
+      <figcaption class="media-caption">Coupled UAV, reel, tether, and payload model</figcaption>
+    </figure>
+      </div>
+    </div>
 
     <h2>Controller Design and Low Frequency Learning</h2>
     <p>The geometric controller uses adaptive gains to handle both tether states. The Low Frequency Learning (LFL) filter was developed as a key addition, filtering through high frequency noise by comparing it to a weight estimate, eliminating leakage bias. Compared to standard MRAC, LFL tracked much more precisely, required less control rate effort from the UAV, and achieved this at the same learning rate, proving to be an effective addition to the controller for more effective response.</p>
+    <figure class="project-figure figure-results">
+      <img src="images/RTMUAV/LFLResults.png" alt="Tracking-error comparison of feedforward, MRAC, and Low Frequency Learning, with near-end tether tension during re-engagement" onclick="openLightbox(this)" loading="lazy" decoding="async">
+      <figcaption class="media-caption">LFL tracking comparison during deployment and retrieval, with tether tension and tracking response during re-engagement</figcaption>
+    </figure>
     <div class="media-grid-2col">
       <div>
         <video src="images/RTMUAV/UAV.mp4" controls style="width:100%;border:1px solid var(--line);"></video>
@@ -370,28 +409,40 @@
 
     <h2>Disturbance Modeling</h2>
     <ul>
-      <li>8-tone gust field applied throughout modeling and tests</li>
-      <li>Sensor noise included in tension feedback term</li>
-      <li>Ran randomized simulations and extracted 95th-percentile excursion envelopes across tether lengths of 2 to 6 m</li>
-      <li>Tested and compared results from 2D and 3D simulations</li>
+      <li>Realistic disturbances incorporated into the modeling and tests</li>
+      <li>8-tone gust field</li>
+      <li>Sensor noise included in the tension feedback term</li>
     </ul>
 
     <h2>Goals</h2>
     <ul>
       <li>Properly address tether dynamics during reeling movements</li>
       <li>Maintain stability in cases of slack to taut re-engagements and wind or other disturbances</li>
-      <li>Show tracking errors are within bounded errors for stability throughout mission horizon</li>
+      <li>Demonstrate bounded tracking error throughout the mission</li>
       <li>Incorporate realistic uncertainties and disturbances to validate controller robustness</li>
     </ul>
 
     <h2>Certified Envelopes for RTMUAV Operation</h2>
+    <div class="section-layout">
+      <div>
     <ul>
       <li>Maneuver envelopes to replace fixed safety margins with maneuver-specific, validated clearance requirements</li>
-      <li>Tested with tether lengths from 2 to 6 meters, comparing 2D and 3D simulation results</li>
+      <li>Ran randomized simulations and extracted 95th-percentile excursion envelopes</li>
+      <li>Tested with tether lengths from 2 to 6 meters</li>
+      <li>Tested and compared results from 2D and 3D simulations</li>
       <li>Hover and Reel: longer tether and larger disturbance generally increase required clearance; full 3D validation shows the planar model needs a fidelity correction</li>
       <li>Transit: envelope increases strongly with both speed and tether length; planning can trade transit speed against required clearance</li>
-      <li>Swing Arrest: peak excursion is similar in planar and 3D; gain sweep showed tuning helps but does not eliminate the discrepancy</li>
+      <li>Swing Arrest: peak excursion is similar in planar and 3D, mostly due to the initial swing; gain sweeps showed tuning helps but does not eliminate the discrepancy</li>
+      <li>Observed large operating-excursion cones in some runs with a 2 m tether</li>
     </ul>
+      </div>
+      <div class="section-media">
+    <figure class="project-figure figure-envelope">
+      <img src="images/RTMUAV/95LateralExcursion.png" alt="Payload lateral excursion versus tether length with randomized trajectories and the 95th-percentile excursion envelope" onclick="openLightbox(this)" loading="lazy" decoding="async">
+      <figcaption class="media-caption">Randomized payload trajectories and the 95th-percentile lateral-excursion envelope</figcaption>
+    </figure>
+      </div>
+    </div>
 
     <h2>Reeling Platform</h2>
     <ul>
@@ -405,7 +456,7 @@
 
     <h2>Awards and Presentations</h2>
     <ul>
-      <li>NASA SC Space Grant Consortium, 2026</li>
+      <li>NASA SC Space Grant Consortium Undergraduate Research Award, 2026</li>
       <li>2nd Place, IMECE 2025 ASME Undergraduate Expo</li>
       <li>Magellan Mini Undergraduate Research Grant, 2025</li>
       <li>Undergraduate Conference Grant, USC, November 2025</li>
@@ -430,7 +481,7 @@
       <li>Re-established the USC FSAE program from scratch, recruiting, organizing, and leading 8 aerodynamics engineers</li>
       <li>Procured all materials and tools needed, talked with college heads to gain access to funding and space to construct the car</li>
       <li>Extensive recruitment opportunities to get as many people helping with the car as possible</li>
-      <li>Helped secure industry sponsorships to fund team operations, tools, and components</li>
+      <li>Helped secure industry sponsorships, including Sigmatex, to support team operations, tools, and components</li>
       <li>Developed onboarding curriculum to train new members on ANSYS Fluent, building team-wide simulation competency from scratch</li>
     </ul>
     <h2>Aerodynamic Package Development</h2>
@@ -470,59 +521,62 @@
     <div class="proj-desc">Designed a lightweight aluminum I-beam for a class bending-test challenge, using iterative CAD and Abaqus analysis to meet weight, strength, and manufacturing requirements. Personally handled CAD modeling, design iterations, finite element simulation, and machining drawings.</div>
   </div>
   <div class="proj-body">
-    <h2>Design Constraints and Manufacturing</h2>
+    <h2>Design Constraints</h2>
     <ul>
-      <li>Required four holes through the web, a final weight below 1 lb, and elastic behavior under at least 6,250 lbf, corresponding to a 1.25 factor on the 5,000 lbf design load</li>
+      <li>Required four holes through the web, a final weight below 1 lb, and elastic behavior under at least 6,250 lbf</li>
       <li>Developed a 6061 aluminum beam with rounded flange cutouts to reduce weight while limiting sharp transitions and stress concentrations</li>
-      <li>Personally handled CAD modeling, design iterations, Abaqus simulation, and machining drawings within the project team</li>
       <li>Created dimensioned machining drawings, learning and applying basic geometric dimensioning and tolerancing (GD&amp;T) principles to communicate manufacturing requirements</li>
-      <li>Coordinated with machinists to clarify dimensions and confirm the design could be manufactured</li>
       <li>Achieved a final weight of 0.905 lb and manufacturing cost of $207.37, below the 1 lb limit and $600 budget</li>
     </ul>
 
     <p><a href="images/FEA_Project/final_revision.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">View Machining Drawings (PDF)</a></p>
 
     <h2>Abaqus Finite Element Analysis</h2>
+    <div class="section-layout section-layout--fea">
+      <div>
     <ul>
       <li>Modeled three-point bending with roller supports spaced 8 in apart and a central load increasing to 6,250 lbf, using frictionless contact</li>
-      <li>Defined 6061 aluminum with Young's modulus of 10,000 ksi, Poisson's ratio of 0.33, and an elastoplastic material model with an initial yield stress of 40 ksi</li>
+      <li>Defined 6061 aluminum with Young’s modulus of 10,000 ksi, Poisson’s ratio of 0.33, and an elastoplastic material model with an initial yield stress of 40 ksi</li>
       <li>Used C3D8R eight-node, reduced-integration solid elements to capture three-dimensional deformation at a manageable computational cost</li>
       <li>Applied a general mesh spacing of 0.20 in, with local refinement to 0.02 in along selected edges near tighter geometric features</li>
       <li>Compared von Mises stress distributions and stress concentrations across design iterations to guide material removal and geometry changes</li>
-      <li>Checked that support reactions balanced the applied load and extracted bottom-surface deflection at midspan for comparison with experimental measurements</li>
     </ul>
-
-    <div class="media-stack">
-      <div>
-        <img src="images/FEA_Project/Final_Mises.png" alt="Abaqus von Mises stress contour and finite element mesh of the I-beam web around its four holes" onclick="openLightbox(this)" style="cursor:pointer;background-color:#fff">
-        <div class="media-caption">Von Mises stress distribution and local mesh refinement in the final beam design</div>
       </div>
-      <div>
-        <img src="images/FEA_Project/Final_U.png" alt="Abaqus displacement contour of the final aluminum I-beam design" onclick="openLightbox(this)" style="cursor:pointer;background-color:#fff">
-        <div class="media-caption">Simulated displacement of the final I-beam design</div>
+      <div class="section-media">
+        <figure class="project-figure">
+          <img src="images/FEA_Project/Final_Mises.png" alt="Abaqus von Mises stress contour and finite element mesh of the I-beam web around its four holes" onclick="openLightbox(this)" style="cursor:zoom-in;background-color:#fff" loading="lazy" decoding="async">
+          <figcaption class="media-caption">Von Mises stress distribution and local mesh refinement in the final beam design</figcaption>
+        </figure>
+        <figure class="project-figure">
+          <img src="images/FEA_Project/Final_U.png" alt="Abaqus displacement contour of the final aluminum I-beam design" onclick="openLightbox(this)" style="cursor:zoom-in;background-color:#fff" loading="lazy" decoding="async">
+          <figcaption class="media-caption">Simulated displacement of the final I-beam design</figcaption>
+        </figure>
       </div>
     </div>
 
     <h2>Experimental Validation and Results</h2>
+    <div class="section-layout section-layout--fea">
+      <div>
     <ul>
       <li>Compared Abaqus predictions with measured bottom-surface deflection at midspan during a three-point bending test</li>
+      <li>Used digital image correlation (DIC) to visualize surface strain during loading; observed strain patterns were qualitatively consistent with the simulation</li>
       <li>Predicted and measured load–deflection curves showed similar trends, with approximately 11% difference in deflection near the end of the elastic range</li>
-      <li>Differences may reflect idealized support and contact conditions and variation in the physical test setup</li>
-      <li>Remained elastic through 10,000 lbf, exceeding the required elastic load capacity by 60%</li>
-      <li>Testing stopped at the hydraulic press's 11,000 lbf limit, with minimal plastic deformation observed</li>
+      <li>Testing stopped at the hydraulic press’s 11,000 lbf limit, with minimal plastic deformation observed</li>
       <li>Met all project requirements, including web-hole geometry, weight, elastic load capacity, and manufacturing budget</li>
     </ul>
-
-    <div class="media-stack">
-      <div>
-        <img src="images/FEA_Project/DefelectionvsLoad.png" alt="Measured and Abaqus-predicted midspan deflection plotted against applied load" onclick="openLightbox(this)" style="cursor:pointer">
-        <div class="media-caption">Bottom-surface deflection at midspan: Abaqus simulation versus experiment</div>
       </div>
-      <div>
-        <img src="images/FEA_Project/TestingPic.jpg" alt="Physical three-point bending test of the manufactured aluminum I-beam" onclick="openLightbox(this)" style="cursor:pointer">
-        <div class="media-caption">Physical bending test of the manufactured I-beam</div>
+      <div class="section-media">
+        <figure class="project-figure">
+          <img src="images/FEA_Project/DefelectionvsLoad.png" alt="Measured and Abaqus-predicted midspan deflection plotted against applied load" onclick="openLightbox(this)" style="cursor:zoom-in" loading="lazy" decoding="async">
+          <figcaption class="media-caption">Bottom-surface deflection at midspan: Abaqus simulation versus experiment</figcaption>
+        </figure>
+        <figure class="project-figure figure-test">
+          <img src="images/FEA_Project/TestingPic.jpg" alt="Physical three-point bending test of the manufactured aluminum I-beam" onclick="openLightbox(this)" style="cursor:zoom-in" loading="lazy" decoding="async">
+          <figcaption class="media-caption">Physical bending test of the manufactured I-beam</figcaption>
+        </figure>
       </div>
     </div>
+
   </div>
   <footer>shashwat06yadav@gmail.com &nbsp;·&nbsp; yadavs@email.sc.edu &nbsp;·&nbsp; (803) 665-9096 &nbsp;·&nbsp; <a href="https://linkedin.com/in/shashwatyadav06" target="_blank">LinkedIn</a> &nbsp;·&nbsp; US Citizen</footer>
 </div>
@@ -539,7 +593,7 @@
     <h2>Overview</h2>
     <p>Supersonic inlet–isolators compress incoming air while helping isolate the inlet from pressure disturbances generated downstream. Excessive back pressure can drive the internal shock system upstream, disrupt airflow, and cause inlet unstart. This project uses ANSYS Fluent to investigate these flow features in a geometry based on a published UT Austin experiment. The goal is to assess how well a compressible RANS model reproduces the experimental flow and identify where numerical resolution, boundary conditions, and modeling assumptions limit its predictions.</p>
 
-    <h2>Compressible Flow and Numerical Setup</h2>
+    <h2>Compressible-Flow Modeling</h2>
     <ul>
       <li>Configured a compressible Navier–Stokes model in ANSYS Fluent, including the energy equation to account for temperature changes through shocks and expansions</li>
       <li>Modeled air using ideal-gas density and temperature-dependent molecular viscosity</li>
@@ -548,7 +602,7 @@
       <li>Developed a steady baseline to initialize transient cases and distinguish the original wave pattern from changes caused by downstream pressure forcing</li>
     </ul>
 
-    <h2>Steady-State Baseline</h2>
+    <h2>Steady Baseline and Preliminary Results</h2>
     <ul>
       <li>Obtained an internal pattern of oblique shock reflections and expansion waves as the incoming flow passes through the inlet and isolator</li>
       <li>Examined static-pressure contours to identify compression regions, wave-reflection locations, and interactions with the wall boundary layers</li>
@@ -563,12 +617,11 @@
       </div>
     </div>
 
-    <h2>Transient Back-Pressure Investigation</h2>
+    <h2>Transient Back-Pressure Response</h2>
     <ul>
       <li>Starting from the steady baseline, prescribed a linear outlet-pressure ramp toward 200 kPa at 2 × 10⁸ Pa/s, followed by a constant-pressure hold</li>
       <li>Used a 1 μs time step to investigate the evolving response to downstream pressure forcing; time-step sensitivity remains part of the numerical assessment</li>
       <li>Examined changes in shock structure and the growth of low-velocity regions that reduce the effective flow passage</li>
-      <li>Investigating whether the predicted response develops into a sustained internal shock system or progresses toward inlet unstart</li>
       <li>Treating the prescribed pressure ramp as an idealized downstream disturbance, with its differences from the experimental throttling mechanism considered during comparison</li>
     </ul>
 
@@ -583,14 +636,11 @@
       </div>
     </div>
 
-    <h2>Experimental Comparison and Modeling Limitations (In Progress)</h2>
+    <h2>Experimental Comparison and Model Assessment (In Progress)</h2>
     <ul>
-      <li>Compare predicted and measured normalized wall pressure, focusing on pressure-rise magnitude and the axial locations of major wave interactions</li>
-      <li>Evaluate whether differences originate primarily in the steady baseline or emerge during transient forcing</li>
-      <li>Assess sensitivity to mesh resolution, near-wall spacing, time step, and convergence within each transient step</li>
-      <li>Examine the influence of the incoming boundary-layer profile and upstream domain extent on separation and shock motion</li>
-      <li>Distinguish agreement in the overall flow pattern from quantitative agreement in pressure, shock position, and transient response</li>
-      <li>Use the comparison to identify which flow features the current model reproduces reliably and which require changes in numerical resolution or physical modeling</li>
+      <li>Compare normalized wall pressure and wave-reflection locations with the UT Austin reference</li>
+      <li>Evaluate sensitivity to mesh resolution, time step, incoming boundary-layer conditions, and domain extent</li>
+      <li>Assess how the turbulence model and prescribed pressure forcing affect agreement with the experiment</li>
     </ul>
 
   </div>
@@ -753,7 +803,7 @@
     <div class="skill-group-inner">
     <div class="skill-group-lbl">ENGINEERING DISCIPLINES</div>
     <div class="skill-item"><div><div class="skill-name">Contact and Material Modeling</div><div class="skill-desc">Applied frictionless roller contact and an elastoplastic aluminum material model in Abaqus to simulate three-point bending.</div></div><span class="skill-level">Intermediate</span></div>
-    <div class="skill-item"><div><div class="skill-name">Experimental Validation</div><div class="skill-desc">Compared Abaqus-predicted and measured load–deflection behavior for a manufactured I-beam and evaluated differences between the model and physical test.</div></div><span class="skill-level">Intermediate</span></div>
+    <div class="skill-item"><div><div class="skill-name">Experimental Validation</div><div class="skill-desc">Compared Abaqus-predicted and measured load–deflection behavior for a manufactured I-beam; used digital image correlation (DIC) to visualize surface strain during loading and assess qualitative agreement with simulation.</div></div><span class="skill-level">Intermediate</span></div>
     <div class="skill-item"><div><div class="skill-name">Control Systems Design</div><div class="skill-desc">Geometric controller design with state-switching logic and adaptive gains for the RTMUAV system, validated against real-world disturbances.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">UAV Dynamics and Navigation</div><div class="skill-desc">Full coupled dynamic modeling of UAV, tether, and payload interactions across slack and taut tether states, including nonlinear effects.</div></div><span class="skill-level">Proficient</span></div>
     <div class="skill-item"><div><div class="skill-name">Aerodynamic Design</div><div class="skill-desc">Full external aero package design including front wing, rear wing, nose, and sidepods for FSAE competition, and F1 car modeling for crosswind CFD study.</div></div><span class="skill-level">Intermediate</span></div>
@@ -799,7 +849,7 @@
   </div>
   <div class="text-body">
     <h2>Background</h2>
-    <p>I am Shashwat Yadav, an aerospace engineering student at the Honors College at the University of South Carolina. I am part of the class of 2028 and currently have a 4.0 GPA. I have minors in electrical engineering, mechanical engineering, and nuclear engineering. I have experience with control systems and avionics engineering through my research in the Dynamics and Control Lab, and I have gained a lot of experience with aerodynamics and CFD studies through my time as the Aerodynamics Team Lead at the Society of Automotive Engineers at the University of South Carolina. My aspirations for my career are to push the boundaries of engineering by working in areas like space, military aircraft, motorsports, and propulsion. I have always been interested in topics like space and hypersonics throughout my life, but especially after high school. Some of my hobbies in my free time include calisthenics, rock climbing, and chess. I also enjoy having personal projects to expand my knowledge on my own with topics like Formula 1, electronics, etc.</p>
+    <p>I am an aerospace engineering student interested in dynamics, control systems, aerodynamics, and structural design. My experience spans UAV controls research, Formula SAE aerodynamic development, and independent computational studies of high-speed and motorsport flows. I enjoy connecting mathematical models and simulations with practical design, manufacturing, and testing. This portfolio highlights my technical contributions, design decisions, and results across these projects.</p>
     <h2>Education</h2>
     <p><strong style="color:var(--text);">University of South Carolina</strong> · Aug 2024, Present<br>
     B.S. Aerospace Engineering · GPA 4.0 · Class of 2028<br>
